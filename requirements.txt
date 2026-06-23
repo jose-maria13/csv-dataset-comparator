@@ -1,0 +1,4 @@
+# CSV Dataset Comparator — Python 3.10+
+# Solo biblioteca estándar; sin dependencias obligatorias.
+# Opcional para barra de progreso:
+# tqdm>=4.66.0

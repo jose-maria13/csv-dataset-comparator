@@ -1,0 +1,4 @@
+id,customer_type,amount,status,updated_at
+1,retail,120.50,active,2026-01-01
+2,business,300.00,active,2026-01-01
+3,retail,85.20,inactive,2026-01-01
